@@ -104,7 +104,7 @@ def browse(subpath):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ryan Cabeen - {{ title }}</title>
+    <title>测试 - {{ title }}</title>
 
     <script src="https://cdn.tailwindcss.com"></script>
 
@@ -440,7 +440,7 @@ def browse(subpath):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ryan Cabeen - {{ title }}</title>
+    <title>测试 - {{ title }}</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.1/lib/anime.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
